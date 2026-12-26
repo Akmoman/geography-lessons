@@ -1,0 +1,52 @@
+{
+ "id": "/geography-lessons/",
+ "name": "دروس الجغرافيا",
+ "short_name": "الجغرافيا",
+ "description": "دروس الجغرافيا للصفين الحادي عشر والثاني عشر، إعداد الأستاذ عبد الله بن خلف الرواحي",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0A2A33",
+ "theme_color": "#0A2A33",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "img/shot-wide.jpg",
+   "sizes": "1200x800",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "واجهة الموقع على الحاسوب"
+  },
+  {
+   "src": "img/shot-tall.jpg",
+   "sizes": "390x844",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "واجهة الموقع على الهاتف"
+  }
+ ]
+}
