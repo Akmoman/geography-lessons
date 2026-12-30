@@ -1,5 +1,5 @@
 // يحفظ صفحة الموقع لتفتح بلا إنترنت. العروض والدفاتر والفيديوهات تُنزَّل من الشبكة دائمًا.
-const C='geo-lessons-v1';
+const C='geo-lessons-v2';
 const SHELL=['./','manifest.webmanifest','img/earth.webp','img/teacher.jpg','img/plane.png','img/satellite.png','img/ship.png','img/camera.png','img/icon-192.png','font/cairo-arabic-400-normal.woff2','font/cairo-arabic-700-normal.woff2','font/cairo-arabic-900-normal.woff2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('geo-lessons-')&&n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
